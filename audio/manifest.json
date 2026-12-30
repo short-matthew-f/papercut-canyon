@@ -400,9 +400,9 @@
  },
  "vo_gob_attack_1": {
   "file": "vo_gob_attack_1.mp4",
-  "dur": 0.743,
-  "peakDb": -8.83,
-  "lufs": -17.03,
+  "dur": 0.6966,
+  "peakDb": -8.7,
+  "lufs": -16.67,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "vo_gob_attack_2": {
@@ -414,9 +414,9 @@
  },
  "vo_gob_attack_3": {
   "file": "vo_gob_attack_3.mp4",
-  "dur": 0.8359,
+  "dur": 0.6966,
   "peakDb": -10.57,
-  "lufs": -19.15,
+  "lufs": -18.65,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "vo_gob_attack_4": {
@@ -456,30 +456,30 @@
  },
  "vo_gob_die_1": {
   "file": "vo_gob_die_1.mp4",
-  "dur": 1.1378,
-  "peakDb": -8.26,
-  "lufs": -16.07,
+  "dur": 1.2074,
+  "peakDb": -8.28,
+  "lufs": -17.04,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "vo_gob_die_2": {
   "file": "vo_gob_die_2.mp4",
-  "dur": 0.952,
-  "peakDb": -9.1,
-  "lufs": -20.69,
+  "dur": 1.0681,
+  "peakDb": -8.06,
+  "lufs": -18.76,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "vo_gob_die_3": {
   "file": "vo_gob_die_3.mp4",
-  "dur": 0.8824,
-  "peakDb": -7.57,
-  "lufs": -15.75,
+  "dur": 0.9288,
+  "peakDb": -7.75,
+  "lufs": -16.6,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "vo_gob_die_4": {
   "file": "vo_gob_die_4.mp4",
-  "dur": 0.8824,
-  "peakDb": -8.28,
-  "lufs": -16.79,
+  "dur": 0.9752,
+  "peakDb": -7.57,
+  "lufs": -17.25,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "vo_king_roar": {
@@ -512,9 +512,9 @@
  },
  "vo_king_die": {
   "file": "vo_king_die.mp4",
-  "dur": 1.8808,
-  "peakDb": -4.69,
-  "lufs": -15.05,
+  "dur": 2.2756,
+  "peakDb": -3.5,
+  "lufs": -16.05,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "amb_canyon": {
@@ -531,26 +531,26 @@
   "dur": 61.9741,
   "loopStart": 0.5,
   "loopEnd": 61.452381,
-  "peakDb": -4.09,
+  "peakDb": -3.09,
   "lufs": -19.07,
-  "source": "original composition, FluidR3_GM soundfont (MIT) rendered with TinySoundFont + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
+  "source": "original composition (FluidR3_GM soundfont (MIT) rendered with TinySoundFont), re-performed by ACE-Step 1.5 (MIT) + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
  },
  "mus_combat": {
   "file": "mus_combat.mp4",
   "dur": 61.9741,
   "loopStart": 0.5,
   "loopEnd": 61.452381,
-  "peakDb": -3.03,
+  "peakDb": -2.51,
   "lufs": -16.11,
-  "source": "original composition, FluidR3_GM soundfont (MIT) rendered with TinySoundFont + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
+  "source": "original composition (FluidR3_GM soundfont (MIT) rendered with TinySoundFont), re-performed by ACE-Step 1.5 (MIT) + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
  },
  "mus_boss": {
   "file": "mus_boss.mp4",
   "dur": 61.9741,
   "loopStart": 0.5,
   "loopEnd": 61.452381,
-  "peakDb": -3.55,
+  "peakDb": -2.58,
   "lufs": -16.08,
-  "source": "original composition, FluidR3_GM soundfont (MIT) rendered with TinySoundFont + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
+  "source": "original composition (FluidR3_GM soundfont (MIT) rendered with TinySoundFont), re-performed by ACE-Step 1.5 (MIT) + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
  }
 }
