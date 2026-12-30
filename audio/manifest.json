@@ -1,0 +1,521 @@
+{
+ "sfx_stapler_fire_1": {
+  "file": "sfx_stapler_fire_1.mp4",
+  "dur": 0.209,
+  "peakDb": -1.31,
+  "lufs": -15.48,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_stapler_fire_2": {
+  "file": "sfx_stapler_fire_2.mp4",
+  "dur": 0.209,
+  "peakDb": -2.44,
+  "lufs": -15.93,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_stapler_fire_3": {
+  "file": "sfx_stapler_fire_3.mp4",
+  "dur": 0.209,
+  "peakDb": -2.29,
+  "lufs": -15.51,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_stapler_reload": {
+  "file": "sfx_stapler_reload.mp4",
+  "dur": 1.3003,
+  "peakDb": -3.25,
+  "lufs": -24.49,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_punch_fire_1": {
+  "file": "sfx_punch_fire_1.mp4",
+  "dur": 0.952,
+  "peakDb": -2.8,
+  "lufs": -17.34,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_punch_fire_2": {
+  "file": "sfx_punch_fire_2.mp4",
+  "dur": 0.952,
+  "peakDb": -1.95,
+  "lufs": -16.51,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_punch_reload": {
+  "file": "sfx_punch_reload.mp4",
+  "dur": 1.6022,
+  "peakDb": -3.89,
+  "lufs": -24.48,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_ink_launch_1": {
+  "file": "sfx_ink_launch_1.mp4",
+  "dur": 0.5108,
+  "peakDb": -2.15,
+  "lufs": -17.1,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_ink_launch_2": {
+  "file": "sfx_ink_launch_2.mp4",
+  "dur": 0.5108,
+  "peakDb": -2.85,
+  "lufs": -17.08,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_ink_splat_1": {
+  "file": "sfx_ink_splat_1.mp4",
+  "dur": 0.952,
+  "peakDb": -1.94,
+  "lufs": -18.66,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_ink_splat_2": {
+  "file": "sfx_ink_splat_2.mp4",
+  "dur": 0.952,
+  "peakDb": -2.4,
+  "lufs": -18.06,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_ink_reload": {
+  "file": "sfx_ink_reload.mp4",
+  "dur": 1.8112,
+  "peakDb": -3.12,
+  "lufs": -22.93,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_dry_click": {
+  "file": "sfx_dry_click.mp4",
+  "dur": 0.1393,
+  "peakDb": -3.2,
+  "lufs": -22.47,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_swap": {
+  "file": "sfx_swap.mp4",
+  "dur": 0.418,
+  "peakDb": -7.4,
+  "lufs": -24.24,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_step_1": {
+  "file": "sfx_step_1.mp4",
+  "dur": 0.2322,
+  "peakDb": -8.87,
+  "lufs": -28.63,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_step_2": {
+  "file": "sfx_step_2.mp4",
+  "dur": 0.2322,
+  "peakDb": -5.04,
+  "lufs": -28.52,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_step_3": {
+  "file": "sfx_step_3.mp4",
+  "dur": 0.2322,
+  "peakDb": -9.37,
+  "lufs": -28.51,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_step_4": {
+  "file": "sfx_step_4.mp4",
+  "dur": 0.2322,
+  "peakDb": -3.73,
+  "lufs": -28.58,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_jump": {
+  "file": "sfx_jump.mp4",
+  "dur": 0.3251,
+  "peakDb": -4.6,
+  "lufs": -23.5,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_land": {
+  "file": "sfx_land.mp4",
+  "dur": 0.3947,
+  "peakDb": -5.44,
+  "lufs": -25.86,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_hit_paper_1": {
+  "file": "sfx_hit_paper_1.mp4",
+  "dur": 0.1393,
+  "peakDb": -1.7,
+  "lufs": -16.55,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_hit_paper_2": {
+  "file": "sfx_hit_paper_2.mp4",
+  "dur": 0.1393,
+  "peakDb": -2.51,
+  "lufs": -16.49,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_hit_paper_3": {
+  "file": "sfx_hit_paper_3.mp4",
+  "dur": 0.1393,
+  "peakDb": -2.0,
+  "lufs": -16.62,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_crit": {
+  "file": "sfx_crit.mp4",
+  "dur": 0.4412,
+  "peakDb": -3.82,
+  "lufs": -17.43,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_hit_metal_1": {
+  "file": "sfx_hit_metal_1.mp4",
+  "dur": 0.3251,
+  "peakDb": -5.17,
+  "lufs": -19.37,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_hit_metal_2": {
+  "file": "sfx_hit_metal_2.mp4",
+  "dur": 0.3251,
+  "peakDb": -2.29,
+  "lufs": -20.07,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_explode_1": {
+  "file": "sfx_explode_1.mp4",
+  "dur": 1.6022,
+  "peakDb": -2.03,
+  "lufs": -19.47,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_explode_2": {
+  "file": "sfx_explode_2.mp4",
+  "dur": 1.6022,
+  "peakDb": -1.55,
+  "lufs": -19.81,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_crate_break_1": {
+  "file": "sfx_crate_break_1.mp4",
+  "dur": 0.8591,
+  "peakDb": -1.1,
+  "lufs": -20.59,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_crate_break_2": {
+  "file": "sfx_crate_break_2.mp4",
+  "dur": 0.8591,
+  "peakDb": -1.28,
+  "lufs": -19.88,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_crumple_1": {
+  "file": "sfx_crumple_1.mp4",
+  "dur": 0.6037,
+  "peakDb": -1.84,
+  "lufs": -19.77,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_crumple_2": {
+  "file": "sfx_crumple_2.mp4",
+  "dur": 0.6037,
+  "peakDb": -2.8,
+  "lufs": -18.67,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_crumple_3": {
+  "file": "sfx_crumple_3.mp4",
+  "dur": 0.6037,
+  "peakDb": -2.94,
+  "lufs": -18.89,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_plane_dive": {
+  "file": "sfx_plane_dive.mp4",
+  "dur": 1.0217,
+  "peakDb": -4.02,
+  "lufs": -15.31,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_crossbow_1": {
+  "file": "sfx_crossbow_1.mp4",
+  "dur": 0.4412,
+  "peakDb": -3.13,
+  "lufs": -20.58,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_crossbow_2": {
+  "file": "sfx_crossbow_2.mp4",
+  "dur": 0.4412,
+  "peakDb": -2.28,
+  "lufs": -20.14,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_arrow_hit": {
+  "file": "sfx_arrow_hit.mp4",
+  "dur": 0.3251,
+  "peakDb": -1.93,
+  "lufs": -19.79,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_king_slam": {
+  "file": "sfx_king_slam.mp4",
+  "dur": 1.37,
+  "peakDb": -2.88,
+  "lufs": -16.53,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_king_step": {
+  "file": "sfx_king_step.mp4",
+  "dur": 0.6037,
+  "peakDb": -2.61,
+  "lufs": -18.97,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_player_hurt_1": {
+  "file": "sfx_player_hurt_1.mp4",
+  "dur": 0.3947,
+  "peakDb": -4.05,
+  "lufs": -17.44,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_player_hurt_2": {
+  "file": "sfx_player_hurt_2.mp4",
+  "dur": 0.3947,
+  "peakDb": -4.94,
+  "lufs": -18.14,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_player_hurt_3": {
+  "file": "sfx_player_hurt_3.mp4",
+  "dur": 0.3947,
+  "peakDb": -2.62,
+  "lufs": -16.02,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_shield_break": {
+  "file": "sfx_shield_break.mp4",
+  "dur": 0.7663,
+  "peakDb": -3.0,
+  "lufs": -20.04,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_shield_up": {
+  "file": "sfx_shield_up.mp4",
+  "dur": 1.1146,
+  "peakDb": -9.91,
+  "lufs": -20.51,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_pickup_ammo": {
+  "file": "sfx_pickup_ammo.mp4",
+  "dur": 0.4644,
+  "peakDb": -4.87,
+  "lufs": -22.16,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_pickup_health": {
+  "file": "sfx_pickup_health.mp4",
+  "dur": 0.9056,
+  "peakDb": -5.68,
+  "lufs": -20.69,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_pickup_loot": {
+  "file": "sfx_pickup_loot.mp4",
+  "dur": 1.2539,
+  "peakDb": -3.2,
+  "lufs": -18.2,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_chest_open": {
+  "file": "sfx_chest_open.mp4",
+  "dur": 1.4164,
+  "peakDb": -3.75,
+  "lufs": -18.81,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_gate_open": {
+  "file": "sfx_gate_open.mp4",
+  "dur": 3.2044,
+  "peakDb": -3.06,
+  "lufs": -22.33,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_objective": {
+  "file": "sfx_objective.mp4",
+  "dur": 1.1146,
+  "peakDb": -6.21,
+  "lufs": -19.98,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_ui": {
+  "file": "sfx_ui.mp4",
+  "dur": 0.0929,
+  "peakDb": -2.77,
+  "lufs": -19.73,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) + own procedural synthesis"
+ },
+ "sfx_victory": {
+  "file": "sfx_victory.mp4",
+  "dur": 5.0155,
+  "peakDb": -3.16,
+  "lufs": -17.04,
+  "source": "original composition, FluidR3_GM soundfont (MIT) rendered with TinySoundFont + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
+ },
+ "sfx_defeat": {
+  "file": "sfx_defeat.mp4",
+  "dur": 3.1115,
+  "peakDb": -3.22,
+  "lufs": -17.11,
+  "source": "original composition, FluidR3_GM soundfont (MIT) rendered with TinySoundFont + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
+ },
+ "vo_gob_alert_1": {
+  "file": "vo_gob_alert_1.mp4",
+  "dur": 0.4412,
+  "peakDb": -7.05,
+  "lufs": -18.75,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_alert_2": {
+  "file": "vo_gob_alert_2.mp4",
+  "dur": 0.9056,
+  "peakDb": -7.45,
+  "lufs": -17.14,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_alert_3": {
+  "file": "vo_gob_alert_3.mp4",
+  "dur": 0.4412,
+  "peakDb": -7.81,
+  "lufs": -17.48,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_alert_4": {
+  "file": "vo_gob_alert_4.mp4",
+  "dur": 0.4644,
+  "peakDb": -7.81,
+  "lufs": -18.36,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_attack_1": {
+  "file": "vo_gob_attack_1.mp4",
+  "dur": 0.743,
+  "peakDb": -8.83,
+  "lufs": -17.03,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_attack_2": {
+  "file": "vo_gob_attack_2.mp4",
+  "dur": 0.8824,
+  "peakDb": -8.43,
+  "lufs": -18.08,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_attack_3": {
+  "file": "vo_gob_attack_3.mp4",
+  "dur": 0.8359,
+  "peakDb": -10.57,
+  "lufs": -19.15,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_attack_4": {
+  "file": "vo_gob_attack_4.mp4",
+  "dur": 0.8591,
+  "peakDb": -8.69,
+  "lufs": -16.85,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_hurt_1": {
+  "file": "vo_gob_hurt_1.mp4",
+  "dur": 0.6037,
+  "peakDb": -7.77,
+  "lufs": -18.16,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_hurt_2": {
+  "file": "vo_gob_hurt_2.mp4",
+  "dur": 0.5805,
+  "peakDb": -7.39,
+  "lufs": -19.69,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_hurt_3": {
+  "file": "vo_gob_hurt_3.mp4",
+  "dur": 0.5108,
+  "peakDb": -11.15,
+  "lufs": -19.32,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_hurt_4": {
+  "file": "vo_gob_hurt_4.mp4",
+  "dur": 0.5341,
+  "peakDb": -9.08,
+  "lufs": -17.13,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_die_1": {
+  "file": "vo_gob_die_1.mp4",
+  "dur": 1.1378,
+  "peakDb": -8.26,
+  "lufs": -16.07,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_die_2": {
+  "file": "vo_gob_die_2.mp4",
+  "dur": 1.2074,
+  "peakDb": -8.45,
+  "lufs": -17.83,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_die_3": {
+  "file": "vo_gob_die_3.mp4",
+  "dur": 0.6037,
+  "peakDb": -9.46,
+  "lufs": -18.66,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_gob_die_4": {
+  "file": "vo_gob_die_4.mp4",
+  "dur": 0.9056,
+  "peakDb": -7.84,
+  "lufs": -19.99,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "amb_canyon": {
+  "file": "amb_canyon.mp4",
+  "dur": 37.0126,
+  "loopStart": 0.5,
+  "loopEnd": 36.5,
+  "peakDb": -5.55,
+  "lufs": -24.08,
+  "source": "Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker)"
+ },
+ "mus_explore": {
+  "file": "mus_explore.mp4",
+  "dur": 61.9741,
+  "loopStart": 0.5,
+  "loopEnd": 61.452381,
+  "peakDb": -4.09,
+  "lufs": -19.07,
+  "source": "original composition, FluidR3_GM soundfont (MIT) rendered with TinySoundFont + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
+ },
+ "mus_combat": {
+  "file": "mus_combat.mp4",
+  "dur": 61.9741,
+  "loopStart": 0.5,
+  "loopEnd": 61.452381,
+  "peakDb": -3.03,
+  "lufs": -16.11,
+  "source": "original composition, FluidR3_GM soundfont (MIT) rendered with TinySoundFont + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
+ },
+ "mus_boss": {
+  "file": "mus_boss.mp4",
+  "dur": 61.9741,
+  "loopStart": 0.5,
+  "loopEnd": 61.452381,
+  "peakDb": -3.55,
+  "lufs": -16.08,
+  "source": "original composition, FluidR3_GM soundfont (MIT) rendered with TinySoundFont + percussion from Stable Audio 3 Medium (Stability AI Community License; outputs owned by the maker) and own procedural synthesis"
+ }
+}
