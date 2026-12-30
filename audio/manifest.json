@@ -463,23 +463,58 @@
  },
  "vo_gob_die_2": {
   "file": "vo_gob_die_2.mp4",
-  "dur": 1.2074,
-  "peakDb": -8.45,
-  "lufs": -17.83,
+  "dur": 0.952,
+  "peakDb": -9.1,
+  "lufs": -20.69,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "vo_gob_die_3": {
   "file": "vo_gob_die_3.mp4",
-  "dur": 0.6037,
-  "peakDb": -9.46,
-  "lufs": -18.66,
+  "dur": 0.8824,
+  "peakDb": -7.57,
+  "lufs": -15.75,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "vo_gob_die_4": {
   "file": "vo_gob_die_4.mp4",
-  "dur": 0.9056,
-  "peakDb": -7.84,
-  "lufs": -19.99,
+  "dur": 0.8824,
+  "peakDb": -8.28,
+  "lufs": -16.79,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_king_roar": {
+  "file": "vo_king_roar.mp4",
+  "dur": 2.4149,
+  "peakDb": -5.52,
+  "lufs": -15.4,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_king_laugh": {
+  "file": "vo_king_laugh.mp4",
+  "dur": 2.3452,
+  "peakDb": -3.78,
+  "lufs": -15.55,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_king_hurt_1": {
+  "file": "vo_king_hurt_1.mp4",
+  "dur": 0.9288,
+  "peakDb": -3.73,
+  "lufs": -15.73,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_king_hurt_2": {
+  "file": "vo_king_hurt_2.mp4",
+  "dur": 1.1146,
+  "peakDb": -3.2,
+  "lufs": -15.4,
+  "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
+ },
+ "vo_king_die": {
+  "file": "vo_king_die.mp4",
+  "dur": 1.8808,
+  "peakDb": -4.69,
+  "lufs": -15.05,
   "source": "Qwen3-TTS 1.7B VoiceDesign (Apache-2.0), fully synthetic voice, pitch-processed"
  },
  "amb_canyon": {
